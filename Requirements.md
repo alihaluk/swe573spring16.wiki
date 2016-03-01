@@ -84,8 +84,8 @@ application must have about us page.
 1. As a member, I should be able to browse announcements.
 1. As a member, I should be able to make comment on products.
 1. As a member, I should be able to rate product quality which bought by me.
-1. As a member who is an approved 'Seller', I should be able to sell items on the Kiosk.
-1. As a member who is an approved 'Stocker', I should be able to enter stock numbers of products.
+1. As a member who is an approved as 'Seller', I should be able to sell items on the Kiosk.
+1. As a member who is an approved as 'Stocker', I should be able to enter stock numbers of products.
 
 ### R4. Kiosk Operations
 1. As a 'Seller', I should be able to browse stocked items.
