@@ -78,16 +78,19 @@ application must have about us page.
 ### R3. Member Duties & Abilities
 1. As a member, I should be able to volunteer to help identifying producers.
 1. As a member, I should be able to volunteer to help selling/packaging/stocking items.
+1. As a member who is an approved as 'Seller', I should be able to sell items on the Kiosk.
+1. As a member who is an approved as 'Stocker', I should be able to enter stock numbers of products.
+
+### R4. Web Operations
 1. As a member, I should be able to browse works which need a volunteer.
+1. As a member, I should be able to volunteer a work/task.
 1. As a member, I should be able to browse producers, items and their properties.
 1. As a member, I should be able to browse items that I bought.
 1. As a member, I should be able to browse announcements.
 1. As a member, I should be able to make comment on products.
 1. As a member, I should be able to rate product quality which bought by me.
-1. As a member who is an approved as 'Seller', I should be able to sell items on the Kiosk.
-1. As a member who is an approved as 'Stocker', I should be able to enter stock numbers of products.
 
-### R4. Kiosk Operations
+### R5. Kiosk Operations
 1. As a 'Seller', I should be able to browse stocked items.
 1. As a 'Seller', I should be able to add items to cart with an unit value.
 1. As a 'Seller', I should be able to list cart items and see total cost of the cart.
