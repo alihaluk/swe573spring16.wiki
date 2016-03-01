@@ -21,6 +21,10 @@ can be individual or group.
 
 have profiles, that profiles can be private or public.
 
+**admins:**
+
+this is a user role.
+
 **work:**
 
 * description
@@ -32,7 +36,23 @@ have profiles, that profiles can be private or public.
 * quantity & multiplied price
 * list of items
 
-### Requirements (Draft)
+
+## Requirements (Draft)
+
+### R1. Administration
+1. As an admin, I should be able to post announcements.
+1. As an admin, I should be able to set product prices.
+1. As an admin, I should be able to approve/confirm volunteering applies.
+
+### R2. Member Duties & Abilities
+1. As a member, I should be able to volunteer to help identifying producers.
+1. As a member, I should be able to volunteer to help selling/packaging/stocking items.
+1. As a member, I should be able to browse works which need a volunteer.
+1. As a member, I should be able to browse producers, items and their properties.
+1. As a member, I should be able to browse items that I bought.
+1. As a member, I should be able to browse announcements.
+1. As a member, I should be able to make comment on products.
+1. As a member, I should be able to rate product quality which bought by me.
 
 members have duties:
 
