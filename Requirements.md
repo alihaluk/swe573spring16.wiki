@@ -65,7 +65,7 @@ application must have about us page.
 
 ### R1. Deployment
 
-1. Customer shall deploy and use the system on her/his own machine.
+1. There should be two different interface, web app and kiosk app.
 1. The App shall based on Tomcat (version number will announced later)
 1. The App shall use Java and MySQL (version number will announced later)
 
