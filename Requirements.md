@@ -33,6 +33,20 @@ this is a user role.
 * deadline
 * status
 
+**Seller:**
+
+* members can be volunteered to be a Seller in specific timeline.
+* only Seller has able to sell products on the Kiosk.
+
+**Stocker:**
+
+* members can be volunteered to be a Stocker in specific timeline.
+* Stocker has able to enter stock numbers of a product.
+
+**Kiosk:**
+
+* physical device on the COORP location, a kind of Point Of Sale machine.
+
 **register/cart:**
 
 * quantity & multiplied price
@@ -47,7 +61,7 @@ application must have about us page.
 
 ## Requirements (Draft)
 
-> Update 1
+> Update 1.1
 
 ### R1. Administration
 1. As an admin, I should be able to post announcements.
@@ -63,3 +77,5 @@ application must have about us page.
 1. As a member, I should be able to browse announcements.
 1. As a member, I should be able to make comment on products.
 1. As a member, I should be able to rate product quality which bought by me.
+1. As a member who is an approved 'Seller', I should be able to sell items on the Kiosk.
+1. As a member who is an approved 'Stocker', I should be able to enter stock numbers of products.
