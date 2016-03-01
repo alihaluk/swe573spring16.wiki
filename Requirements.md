@@ -38,7 +38,6 @@ this is a user role.
 
 system must be able to:
 
-* announce work that needs to be done
 * track sales & stock
 * report sales
 
