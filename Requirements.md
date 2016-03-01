@@ -14,6 +14,7 @@ members can buy it.
 * category
 * producer
 * producing_Type (organic, free_range etc.)
+* unit (pack, box, piece)
 
 **producers:**
 
@@ -85,3 +86,8 @@ application must have about us page.
 1. As a member, I should be able to rate product quality which bought by me.
 1. As a member who is an approved 'Seller', I should be able to sell items on the Kiosk.
 1. As a member who is an approved 'Stocker', I should be able to enter stock numbers of products.
+
+### R4. Kiosk Operations
+1. As a 'Seller', I should be able to browse stocked items.
+1. As a 'Seller', I should be able to add items to cart with an unit value.
+1. As a 'Seller', I should be able to list cart items and see total cost of the cart.
