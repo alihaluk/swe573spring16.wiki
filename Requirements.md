@@ -60,7 +60,7 @@ system must be able to:
 
 application must have about us page.
 
-## Requirements (Draft)
+## Requirements
 
 > Update 1.1
 
