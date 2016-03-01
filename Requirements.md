@@ -63,12 +63,18 @@ application must have about us page.
 
 > Update 1.1
 
-### R1. Administration
+### R1. Deployment
+
+1. Customer shall deploy and use the system on her/his own machine.
+1. The App shall based on Tomcat (version number will announced later)
+1. The App shall use Java and MySQL (version number will announced later)
+
+### R2. Administration
 1. As an admin, I should be able to post announcements.
 1. As an admin, I should be able to set product prices.
 1. As an admin, I should be able to approve/confirm volunteering applies.
 
-### R2. Member Duties & Abilities
+### R3. Member Duties & Abilities
 1. As a member, I should be able to volunteer to help identifying producers.
 1. As a member, I should be able to volunteer to help selling/packaging/stocking items.
 1. As a member, I should be able to browse works which need a volunteer.
