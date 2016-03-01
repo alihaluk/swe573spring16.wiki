@@ -36,6 +36,13 @@ this is a user role.
 * quantity & multiplied price
 * list of items
 
+system must be able to:
+
+* announce work that needs to be done
+* track sales & stock
+* report sales
+
+application must have about us page.
 
 ## Requirements (Draft)
 
@@ -53,26 +60,3 @@ this is a user role.
 1. As a member, I should be able to browse announcements.
 1. As a member, I should be able to make comment on products.
 1. As a member, I should be able to rate product quality which bought by me.
-
-members have duties:
-
-* helping identify producers
-* helping selling/packaging/stocking items
-* browse works which need volunteer
-* volunteer for a work
-
-members must be able to:
-
-* browse producers, items and their properties
-* browse items they bought
-* browse announcements
-* comment on items
-* rare item quality
-
-system must be able to:
-
-* announce work that needs to be done
-* track sales & stock
-* report sales
-
-application must have about us page.
