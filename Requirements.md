@@ -15,14 +15,23 @@ members can buy it.
 * producer
 * producing_Type (organic, free_range etc.)
 * unit (pack, box, piece)
+* there will be a special unit (by weight) that is required calculating process in order to find out real cost. For example, 'X Peyniri' has price (36 TRY per Kg), customer want to buy a package that is weighed out 560 Gr, then system should calculate the actual cost (20,16 TRY)
 
 **producers:**
 
 can be individual or group.
 
+**producer profiles:**
+
+should be well presented.
+
 **members:**
 
 have profiles, that profiles can be private or public.
+
+**member profiles:**
+
+has information about volunteering.
 
 **admins:**
 
@@ -33,6 +42,9 @@ this is a user role.
 * description
 * deadline
 * status
+
+There will be urgent announcements.
+There will be fixed works such as 'selling' that no need for announcement.
 
 **Seller:**
 
@@ -57,6 +69,7 @@ system must be able to:
 
 * track sales & stock
 * report sales
+* keep logs especially on POS app.
 
 application must have about us page.
 
@@ -78,7 +91,7 @@ application must have about us page.
 ### R3. Member Duties & Abilities
 1. As a member, I should be able to volunteer to help identifying producers.
 1. As a member, I should be able to volunteer to help selling/packaging/stocking items.
-1. As a member who is an approved as 'Seller', I should be able to sell items on the Kiosk.
+1. As a member who is an approved as 'Seller', I should be able to sell items on the POS app.
 1. As a member who is an approved as 'Stocker', I should be able to enter stock numbers of products.
 
 ### R4. Web Operations
@@ -90,7 +103,7 @@ application must have about us page.
 1. As a member, I should be able to make comment on products.
 1. As a member, I should be able to rate product quality which bought by me.
 
-### R5. Kiosk Operations
+### R5. POS Operations
 1. As a 'Seller', I should be able to browse stocked items.
 1. As a 'Seller', I should be able to add items to cart with an unit value.
 1. As a 'Seller', I should be able to list cart items and see total cost of the cart.
