@@ -1,6 +1,6 @@
 ### Definitions (Draft)
 
-> Update 1
+> Update 1.1
 
 **item/product:**
 
@@ -69,9 +69,11 @@ system must be able to:
 
 * track sales & stock
 * report sales
-* keep logs especially on POS app.
 
-application must have about us page.
+application must:
+
+* have about us page.
+* keep logs especially on POS app.
 
 ## Requirements
 
