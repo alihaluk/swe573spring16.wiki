@@ -31,7 +31,7 @@ have profiles, that profiles can be private or public.
 
 **member profiles:**
 
-has information about volunteering.
+should has information about volunteering.
 
 **admins:**
 
