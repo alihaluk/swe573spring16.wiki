@@ -1,4 +1,4 @@
-### Definitions (Draft)
+### Definitions
 
 > Update 1.1
 
