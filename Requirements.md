@@ -109,3 +109,9 @@ application must:
 1. As a 'Seller', I should be able to browse stocked items.
 1. As a 'Seller', I should be able to add items to cart with an unit value.
 1. As a 'Seller', I should be able to list cart items and see total cost of the cart.
+
+### R6. System Abilities
+1. System shall track sales & stock.
+1. System shall report sales.
+1. System shall keep volunteering and purchase transaction history.
+1. System shall allow users to refer other products in comments.
