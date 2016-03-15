@@ -11,5 +11,9 @@
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_Deployment.jpg" rel="deployment diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_Deployment.jpg)</a>
 ## D2. AddToCart Activity Diagram
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_AddToCart.jpg" rel="addtocart activity diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_AddToCart.jpg)</a>
-## D3. CheckoutCart Activity Diagram
+## D3. AddToCart Sequence Diagram
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_AddToCart_Sequence.jpg" rel="addtocart sequence diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_AddToCart_Sequence.jpg)</a>
+## D4. CheckoutCart Activity Diagram
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg" rel="checkout activity diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg)</a>
+## D5. CheckoutCart Sequence Diagram
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart_Sequence.jpg" rel="checkout sequence diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart_Sequence.jpg)</a>
