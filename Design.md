@@ -7,5 +7,9 @@
 
 # Diagrams
 
-## D1. Deployment
+## D1. Deployment Diagram
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_Deployment.jpg" rel="deployment diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_Deployment.jpg)</a>
+## D2. AddToCart Activity Diagram
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_AddToCart.jpg" rel="deployment diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_AddToCart.jpg)</a>
+## D3. CheckoutCart Activity Diagram
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg" rel="deployment diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg)</a>
