@@ -2,11 +2,11 @@ Welcome to the swe573spring16 wiki!
 
 ## Project Plan
 
-### v1
+### v2
 
-<a href="https://github.com/alihaluk/swe573spring16/wiki/pplan_data.png" rel="project plan">![Plan](https://github.com/alihaluk/swe573spring16/wiki/pplan_data.png)</a>
+<a href="https://github.com/alihaluk/swe573spring16/wiki/pplan_data_v2.png" rel="project plan">![Plan](https://github.com/alihaluk/swe573spring16/wiki/pplan_data_v2.png)</a>
 
-<a href="https://github.com/alihaluk/swe573spring16/wiki/pplan_chart.png" rel="project plan">![Plan](https://github.com/alihaluk/swe573spring16/wiki/pplan_chart.png)</a>
+<a href="https://github.com/alihaluk/swe573spring16/wiki/pplan_chart_v2.png" rel="project plan">![Plan](https://github.com/alihaluk/swe573spring16/wiki/pplan_chart_v2.png)</a>
 
 ## State of Art
 
