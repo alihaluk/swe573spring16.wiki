@@ -17,3 +17,10 @@
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg" rel="checkout activity diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg)</a>
 ## D5. CheckoutCart Sequence Diagram
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart_Sequence.jpg" rel="checkout sequence diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart_Sequence.jpg)</a>
+
+# Mockups:
+
+## M1. Shopping Session
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_shopping.png" rel="shopping 1">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_shopping.png)</a>
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_shopping_checkout.png" rel="shopping 2">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_shopping_checkout.png)</a>
+<a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_shopping_end.png" rel="shopping 3">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_shopping_end.png)</a>
