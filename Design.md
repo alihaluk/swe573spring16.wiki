@@ -18,7 +18,8 @@
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg" rel="checkout activity diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart.jpg)</a>
 ## D5. CheckoutCart Sequence Diagram
 <a href="https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart_Sequence.jpg" rel="checkout sequence diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/BUKOOP_CheckoutCart_Sequence.jpg)</a>
-
+## D6. ER Diagram for Sales Module
+<a href="https://github.com/alihaluk/swe573spring16/wiki/ER_bukoop.jpg" rel="sales er diagram">![Plan](https://github.com/alihaluk/swe573spring16/wiki/ER_bukoop.jpg)</a>
 # Mockups:
 
 ## M1. Shopping Session
